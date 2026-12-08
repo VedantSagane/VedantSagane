@@ -1,16 +1,22 @@
-## Hi there 👋
+ I'm Vedant Sagane
 
-<!--
-**VedantSagane/VedantSagane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
+🏫 Parul University | IEP with Oracle
 
-Here are some ideas to get you started:
+### 💻 About Me
+- Interested in Java Full Stack Development
+- Learning Oracle SQL and PL/SQL
+- Exploring Cloud Computing and AI Technologies
+- Passionate about Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- Java
+- Python
+- C
+- Oracle SQL & PL/SQL
+- HTML, CSS, JavaScript
+- Oracle Cloud Infrastructure
+
+### 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/vedant-sagane-7a4431294
+- GitHub: VedantSagane
